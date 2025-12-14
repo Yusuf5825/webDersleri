@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr"> 
+    <head>
+       <meta charset="utf-8">
+       <title>ilk HTML Sayfam</title>
+       
+    </head>
+    <body>
+      <!-- inputun name'i yoksa yazılım tarafından bihiler gönederilemez -->
+      <!-- readonly yazılan yerde sadece okur girdiyi degistiremezsin-->
+       <form action="" method="get"  enctype="multipart/form-data" id="form1">
+            <fieldset>
+               <legend>Giriş Yap</legend>
+            <label  for="kadi" >Kullanıcı adı</label>
+            <input placeholder="Kullanıcı adınızı yazın."  maxlength="6"  id="kadi" type="text" ><br><br>
+            <label for="sifre">Şifre</label>
+            <input placeholder="Lütfen şifrenizi giriniz" id="sifre" type="password"><br><br>
+            <button type="button">GİRiŞ</button>
+            </fieldset>
+            <input  type="number" min="5" max="15" value="5"> <br>
+            <input  type="url"> <br>
+            <label for="dosya">Dosya Seç:</label>
+            <input  id="dosya" type="file" name="dosya[]" multiple accept="image/*"><br><br>
+            <label > 
+                  <input  type="checkbox">Kuralları kabul ediyorum.
+            </label> <br>
+            <label > 
+                  <input  type="checkbox" checked>Kuralları kabul ediyorum 2.
+            </label> <br>
+            <label >
+                 <input type="radio" name="cinsiyet" value="Erkek" checked>Erkek
+            </label>
+            <label >
+                 <input type="radio" name="cinsiyet" value="Kadın">Kadın
+            </label><br>
+            <input type="hidden" name="test" value="test">
+            <input type="submit" value="Yolla">
+            <input type="submit" formtarget="_blank" value="Yolla 2">
+            <input type="reset" value="Sıfırla">
+       </form>
+       <br><br><br><br>
+
+
+       <input type="color"> <br><br>
+       <input type="date"> <br> <br>
+       <input type="datetime-local"> <br>
+       <input type="month"><br>
+       <input type="week"><br>
+       <input type="number" min="5" max="15"> <br>
+       <input type="range" min="0" max="20" step="5"><br>
+       <input type="search" autofocus> <br>
+       <input type="tel"> <br>
+       <input type="time"> <br>
+       <input type="url"> <br>
+       <input type="text" name="k1adi" autocomplete="off"><br> <br>
+
+       <input name="diller"list="diller" form="form1">
+       <datalist id="diller">
+             <optgroup label="Front-end Diller">
+             <option value="HTML">
+             <option value="CSS">
+             <option value="JavaScript">
+             
+       </datalist> <br> <br>
+       <select name="dil[]" multiple size="7">
+          <optgroup label="Front-end Diller">
+           <option value="css">CSS</option>
+           <option selected value="html">HTML</option>
+           <option value="Js">JavaScript</option>
+          </optgroup>
+          <optgroup label="Back-end Dilleri">
+           <option value="php">PHP</option>
+           <option selected value="javas">JS</option>
+           <option value="pyh">Python</option>
+          </optgroup>
+       </select> <br><br>
+
+       <textarea name=""  cols="40" rows="10"></textarea>
+       <button type="submit">Gönder</button>
+
+    </body>
+</html>
+
